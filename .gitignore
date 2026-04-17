@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+.env.local
+
+# Next.js build output
+frontend/.next/
+
+# Backend uploads
+backend/uploads/
+
+# OS generated files
+.DS_Store
+Thumbs.db
